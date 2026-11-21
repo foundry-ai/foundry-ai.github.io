@@ -168,7 +168,7 @@ The [MILES] team (Machine Intelligence and Learning Systems) is a joint research
 [Pan]: https://polaris.imag.fr/panayotis.mertikopoulos/
 
 [ENSL]: https://www.ens-lyon.fr
-[Aurelien]: https://perso.ens-lyon.fr/aurelien.garivier/www.math.univ-toulouse.fr/_agarivie/index.html
+[Aurelien]: https://perso.ens-lyon.fr/aurelien.garivier/index.php
 
 [FAIRPLAY]: https://team.inria.fr/fairplay/
 [Patrick]: https://patrickloiseau.github.io
