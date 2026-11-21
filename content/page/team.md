@@ -2,7 +2,7 @@
 title: The FOUNDRY Team
 ---
 
-FOUNDRY is bringing together six research teams across France to advance the theoretical foundations of robustness and reliability in AI. Spanning Grenoble, Lyon, Paris, and Lille, the consortium forms a cohesive national network that combines expertise in machine learning, optimization, game theory, statistics, and information theory.
+FOUNDRY is bringing together six research teams across France to advance the theoretical foundations of robustness and reliability in AI. The consortium is coordinated by [Panayotis Mertikopoulos][Pan] and spans six research teams, in Grenoble, Lyon, Paris, and Lille, combining expertise in machine learning, optimization, game theory, statistics, and information theory.
 
 <!--more-->
 
