@@ -29,7 +29,6 @@ FOUNDRY is bringing together six research teams across France to advance the the
 
 ### PhD students
 
-- [Waïss Azizian](https://wazizian.fr) (2022–2026)
 - [Pierre-Louis Cauvin](https://orcid.org/0009-0002-7077-141X) (2024–2027)
 - [Karl Gottlieb](https://orcid.org/0009-0001-0674-4284) (2025–2028)
 - [Rim Hajal](https://orcid.org/0009-0008-3010-5096) (2024–2028)
